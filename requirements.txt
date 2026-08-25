@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+google-genai
+chromadb
+pymupdf
+langchain-text-splitters
+pytest
+httpx
+streamlit
